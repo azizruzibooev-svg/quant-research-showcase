@@ -1,0 +1,9 @@
+# This repo is documentation-only. Keep source code OUT.
+*.py
+*.mq5
+*.ex5
+*.parquet
+*.csv
+*.ini
+__pycache__/
+node_modules/
