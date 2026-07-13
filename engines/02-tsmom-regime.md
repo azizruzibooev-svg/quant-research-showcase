@@ -28,6 +28,8 @@ the real part from the lucky part:
 - On clean Dukascopy data (2023–2026) the raw performance is striking: **PF 2.51,
   exp_R +0.597**, and an independent lookahead audit confirmed no CRT-class bug.
 
+![TSMOM in-sample ideal equity](../assets/tsmom_xau_ideal_equity.png)
+
 ## Why it still does not deploy
 
 The robustness battery is unforgiving, and it should be:
@@ -94,6 +96,8 @@ reaches the same wall from the diversification side.
 
 - На чистых данных Dukascopy (2023–2026) сырая доходность впечатляет: **PF 2.51,
   exp_R +0.597**, и независимый аудит лукахеда подтвердил отсутствие CRT-класса бага.
+
+![TSMOM in-sample идеальная equity](../assets/tsmom_xau_ideal_equity.png)
 
 ## Почему всё равно не деплоится
 
