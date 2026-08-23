@@ -63,8 +63,23 @@ idea
                  └─ registry ... only a candidate clearing ALL of it earns a row
 ```
 
-The registry currently has **zero** validated strategies. That is the honest state, and
-the discipline that keeps it honest is the point of this repository.
+The registry currently has **one** survivor out of 50+ candidates — and honesty requires
+saying it is *grey*: deflated Sharpe 0.822 (below the 0.95 bar), SPA p = 0.049 (borderline),
+probability-of-backtest-overfitting ≈ a coin flip. It trades on a demo watch, unattended,
+while forward data accumulates. Its rules are not published. Everything else below **is**.
+
+---
+
+## Part II — August 2026: forward experiments & field audits
+
+The lab moved from backtesting to *live, pre-registered measurement* — and to auditing
+the claims ecosystem around "AI trading":
+
+| # | Study | One-line result |
+|---|---|---|
+| 6 | [Signal-channel forward audit](research/06-signal-channels-forward-audit.md) | A "VIP" channel's 89.9% win rate loses **−$52,572**; two weeks of forward-logged signals: buys 67%, sells 52% — pure trend beta, entry timing worse than random. |
+| 7 | [Alpha Arena reconstructed on-chain](research/07-alpha-arena-onchain.md) | The famous "LLMs trade real money" leaderboard is a cutoff-date artifact: the winner's closed trades were net-negative (PF 0.97), fees ate 22% of deposit, **nobody swept out with a profit**. |
+| 8 | [Pre-registered LLM observer experiment](research/08-llm-observer-experiment.md) | Everyone ships "AI watches the chart"; nobody measures it. Ours is live: autonomous agent, append-only journal, cost model, placebo controls, declared prior of survival <5%. Verdict at N=100 — whatever it is. |
 
 ---
 ---
@@ -127,5 +142,18 @@ jackknife / DSR / PBO и реал-тик гейт в MT5), переисполь�
                  └─ реестр ..... строку получает только кандидат, прошедший ВСЁ
 ```
 
-Реестр валидированных стратегий сейчас **пуст**. Это честное состояние, и дисциплина,
-которая держит его честным, — и есть смысл репозитория.
+В реестре сейчас **один** выживший из 50+ кандидатов — и честность требует назвать его
+*серым*: дефлированный Шарп 0.822 (ниже планки 0.95), SPA p = 0.049 (на границе),
+вероятность переподгонки бэктеста ≈ монетка. Он торгует на демо-вахте, без участия
+человека, пока копится форвард. Его правила не публикуются. Всё остальное ниже — да.
+
+## Часть II — август 2026: форвард-эксперименты и полевые аудиты
+
+Лаборатория перешла от бэктестов к *живым пре-регистрированным замерам* — и к аудиту
+экосистемы заявлений вокруг «ИИ-трейдинга»:
+
+| # | Работа | Результат одной строкой |
+|---|---|---|
+| 6 | [Форвард-аудит сигнальных каналов](research/06-signal-channels-forward-audit.md) | Винрейт «VIP»-канала 89.9% теряет **−$52 572**; две недели форвард-лога: покупки 67%, продажи 52% — чистая бета тренда, тайминг входов хуже случайного. |
+| 7 | [Alpha Arena, реконструкция по блокчейну](research/07-alpha-arena-onchain.md) | Знаменитая таблица «LLM торгуют реальные деньги» — артефакт даты отсечки: закрытые сделки «победителя» убыточны (PF 0.97), комиссии съели 22% депозита, **с прибылью не ушёл никто**. |
+| 8 | [Пре-регистрированный LLM-наблюдатель](research/08-llm-observer-experiment.md) | «ИИ смотрит на график» продают все — не меряет никто. Наш работает вживую: автономный агент, append-only журнал, модель издержек, плацебо, априори выживания <5%. Вердикт на N=100 — любой. |
